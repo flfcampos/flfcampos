@@ -8,6 +8,8 @@ Exploring how AI can improve IT Operations (ITOps), Cloud and Infrastructure —
 
 My current focus is applying AI and intelligent automation to make IT environments more efficient, reliable, secure and cost-effective.
 
+[LinkedIn](https://www.linkedin.com/in/fabiolfcampos/)
+
 ### Areas of focus
 
 - **AI for ITOps:** smarter infrastructure operations and service management.
